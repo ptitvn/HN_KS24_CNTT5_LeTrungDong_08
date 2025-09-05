@@ -1,15 +1,15 @@
-import React, { useEffect } from 'react';
+import  { useEffect, useState } from 'react';
 type Film = {
     id: number;
     name: string;
     createdAt: string;
 };
 export default function de08() {
-    const [films, setFilms] = React.useState<Film[]>([]);
-    const [newFilmName, setNewFilmName] = React.useState<string>('');
-    const [isEditing, setIsEditing] = React.useState<number | null>(null);
-    const [editFilmName, setEditFilmName] = React.useState<string>('');
-    const [showDeleteConfirm, setShowDeleteConfirm] = React.useState<number | null>(null);
+    const [films, setFilms] = useState<Film[]>([]);
+    const [newFilmName, setNewFilmName] = useState<string>('');
+    const [isEditing, setIsEditing] = useState<number | null>(null);
+    const [editFilmName, setEditFilmName] = useState<string>('');
+    const [showDeleteConfirm, setShowDeleteConfirm] = useState<number | null>(null);
     const handleAddFilm = () => {
         if (newFilmName.trim()) {
             const newFilm: Film = {
